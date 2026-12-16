@@ -40,6 +40,20 @@ def minify_css(html: str) -> tuple[str, int]:
     return html[: m.start(2)] + css + html[m.end(2):], before - len(css)
 
 
+def minify_html(html: str) -> tuple[str, int]:
+    """Collapse inter-tag whitespace + strip comments OUTSIDE script/style."""
+    parts = re.split(r"(<script>.*?</script>|<style>.*?</style>)", html, flags=re.S)
+    saved = 0
+    for i, part in enumerate(parts):
+        if part.startswith("<script") or part.startswith("<style"):
+            continue
+        new = re.sub(r"<!--.*?-->", "", part, flags=re.S)
+        new = re.sub(r">\s+<", "><", new)
+        saved += len(part) - len(new)
+        parts[i] = new
+    return "".join(parts), saved
+
+
 def main() -> int:
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -47,6 +61,8 @@ def main() -> int:
 
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     html, saved = minify_css(html)
+    html, hsaved = minify_html(html)
+    saved += hsaved
 
     # Validation: every $('id') in JS must exist in the HTML.
     js = re.search(r"<script>(.*)</script>", html, re.S).group(1)
