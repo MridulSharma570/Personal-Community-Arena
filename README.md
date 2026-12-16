@@ -5,6 +5,8 @@
 
 A free, personal, all-in-one community website inspired by modern engagement suites (like Arena.im) — built from original code for personal use.
 
+**v6 Ultimate:** Command palette (Ctrl+K), quick-create FAB, keyboard shortcuts, drag-drop/paste/voice/emoji posting, rich text (**bold**, #tags, @mentions, links), feed filters (Trending/Saved), bookmarks, Media Gallery, Nova the mascot onboarding tour, ripple + floating-heart micro-animations, experience settings (motion/compact), PWA install + offline service worker, OG sharing cards.
+
 **Artwork:** Original AI-generated neon community artwork in `assets/` (hero + banner, also used on post covers & Social Hub).
 
 **Design v5:** Cinematic aurora background, blueprint grid, cursor glow, splash screen, scroll progress, 3D-tilt hero artwork with floating live chips, animated gradient buttons.

@@ -1,0 +1,13 @@
+{
+  "name": "Personal Community Arena",
+  "short_name": "Arena",
+  "description": "Your premium social community arena — chat, polls, live blog, Social Hub.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#070713",
+  "theme_color": "#070713",
+  "icons": [
+    { "src": "assets/mascot.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any" }
+  ]
+}
