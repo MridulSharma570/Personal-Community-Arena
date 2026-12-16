@@ -1,7 +1,7 @@
 {
   "name": "personal-community-arena",
   "private": true,
-  "version": "8.2.0",
+  "version": "8.3.0",
   "scripts": {
     "build": "python3 tools/optimize.py || (mkdir -p dist && cp index.html manifest.webmanifest sw.js dist/ && cp -r assets dist/assets)",
     "optimize": "python3 tools/optimize.py",
