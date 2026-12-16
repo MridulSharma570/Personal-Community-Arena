@@ -5,7 +5,7 @@
 
 A free, personal, all-in-one community website inspired by modern engagement suites (like Arena.im) — built from original code for personal use.
 
-**Design:** Premium dark arena — glassmorphism, neon gradients, animated background, sidebar + right rail, stories row, rich photo post cards (light mode included).
+**Design v4:** Premium dark arena — Sora/Inter typography, glassmorphism + mouse-spotlight cards, animated gradient orbs, floating live-preview hero, scrolling live ticker, stories row, gradient post covers, ❤️/🔥/👏 reactions, typing indicators, confetti celebrations, 5 switchable accent themes (Violet/Ocean/Sunset/Emerald/Gold), editable arena name, scroll-reveal animations (light mode included).
 
 **Features:** Home feed • Group Chat (4 rooms, demo replies) • Discussions & Comments with photo uploads • Polls • Live Blog • Q&A • Events + RSVP • Resources • Private Notes • Rewards/Leaderboard • Search • Notifications • Profile • Export/Import
 
@@ -18,7 +18,7 @@ A free, personal, all-in-one community website inspired by modern engagement sui
 ## Cost: ₹0 / $0
 - Hosting: Vercel Hobby (free)
 - APIs: None needed
-- Database: None yet — data is saved in each visitor's browser (`localStorage`, key `pca-v3`)
+- Database: None yet — data is saved in each visitor's browser (`localStorage`, key `pca-v3` (your v3 data carries over))
 
 ## Add a shared database later (optional, free tier)
 When you want all visitors to see the same chat in real time:
