@@ -5,6 +5,8 @@
 
 A free, personal, all-in-one community website inspired by modern engagement suites (like Arena.im) — built from original code for personal use.
 
+**v8.2 Precision pass:** Fair Rust-vs-JS benchmark (identical task/data, warmup, median-of-3, ms/search + speedup), real timestamp-based FPS (pauses in background tabs), Pulse chart shows true counts with date labels (removed fake +1 baseline), poll percentages use largest-remainder so they always sum to exactly 100, accurate level progress (pts-to-next-level), live Space meter (exact app-data bytes + device quota), spacing design tokens + mobile fixes (FAB/toast no longer collide with the bottom nav, safe-area insets, dynamic-viewport chat height), speed (Pulse/Discover only compute when visible, no more 60s full re-renders wiping drafts, cached Globe gradient), prompt-free inline message editing with 'edited' marker, delete-own-post.
+
 **v8.1 Bugfix pass:** Runtime-audited in a headless DOM harness (full click-through of every view). Fixed: story-viewer & slideshow timers reopening after manual close, app death when IntersectionObserver is missing, `save()` crashing on localStorage quota (photo posts), backup import crashing on invalid/old files (now validated + auto-repaired via state normalization), null-canvas crashes (Pulse/Globe/Brand Kit), service worker caching error responses/HTML-for-images.
 
 **v8 Galaxy:** Scene themes (Midnight/Sunset/Forest/Royal Gold), interactive rotating Community Globe (canvas), daily check-in streaks, Stories viewer with auto-progress, gallery cinema lightbox + slideshow, live event countdowns, champion podium, Brand Kit (instant logo/banner generator + palette export), editable own chat messages, share-poll-to-social, level-up celebrations, hero parallax.
