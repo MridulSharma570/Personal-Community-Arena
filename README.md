@@ -5,6 +5,8 @@
 
 A free, personal, all-in-one community website inspired by modern engagement suites (like Arena.im) — built from original code for personal use.
 
+**v7 Speed (Rust + Python):** Rust compiled to WebAssembly (`rust/arena-core/`, zero deps, 95 KB, unit-tested) runs fuzzy search, trending ranking, hashtag analytics & composer text analysis natively in-browser, with JS fallback + a live Rust-vs-JS benchmark & FPS meter in Pulse/Speed Lab. Python (`tools/optimize.py`) minifies CSS, validates every build (ids, WASM magic) and emits hashed `build-info.json`. Also: Discover (Rust-trending masonry), Pulse analytics chart, chat reply/pin/search, pinned posts, composer templates + draft autosave, sound/haptics, wallpaper picker.
+
 **v6 Ultimate:** Command palette (Ctrl+K), quick-create FAB, keyboard shortcuts, drag-drop/paste/voice/emoji posting, rich text (**bold**, #tags, @mentions, links), feed filters (Trending/Saved), bookmarks, Media Gallery, Nova the mascot onboarding tour, ripple + floating-heart micro-animations, experience settings (motion/compact), PWA install + offline service worker, OG sharing cards.
 
 **Artwork:** Original AI-generated neon community artwork in `assets/` (hero + banner, also used on post covers & Social Hub).
