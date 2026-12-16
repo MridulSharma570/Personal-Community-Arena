@@ -31,7 +31,8 @@ A free, personal, all-in-one community website inspired by modern engagement sui
 - *Connect:* save handles for Instagram, TikTok, X, Telegram, YouTube, Facebook, WhatsApp, LinkedIn, Reddit, Pinterest
 - *Post OUT (Social Studio):* compose once, attach a photo, then 1-tap open each platform's official composer/share/upload with caption ready (X, Facebook, Telegram, WhatsApp, LinkedIn, Reddit, Pinterest). Instagram & TikTok legally block direct posting by ANY outside app — caption auto-copies + their upload screen opens, photo downloads in 1 tap.
 - *Pull IN:* paste a public post link → YouTube/TikTok/Instagram embed & play in-feed, X/Telegram via official embeds; plus free RSS auto-import. Posting queue with due reminders.
-- *Real direct posting* (optional later) needs each platform's developer app + OAuth approval (Telegram Bot API is free; X API is paid; Meta/TikTok need app review) — then share() can be swapped for API calls.
+- *Real Instagram posting (v8.5, implemented):* Social Hub → **Instagram Real Posting** panel. A saved @handle is only a profile link (the UI now says so) — publishing uses the official Meta Graph API: Professional account + linked FB Page + free Meta app (Development mode works for your own/tester accounts) + access token pasted into the panel (session-only by default). Includes Find-my-ID, Verify, media-container → publish flow with permalink result. Instagram fetches media from a **public URL**, so a photo stored only on a device cannot be sent directly.
+- Other platforms' direct posting still needs each platform's developer app + OAuth (Telegram Bot API is free; X API is paid; TikTok needs review).
 
 ## Cost: ₹0 / $0
 - Hosting: Vercel Hobby (free)
