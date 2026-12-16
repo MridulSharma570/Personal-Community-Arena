@@ -1,4 +1,4 @@
-const CACHE = 'pca-v7';
+const CACHE = 'pca-v8';
 const CORE = ['./', 'index.html', 'assets/hero-arena.jpg', 'assets/community-banner.jpg', 'assets/mascot.jpg', 'assets/arena_core.wasm', 'manifest.webmanifest'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
