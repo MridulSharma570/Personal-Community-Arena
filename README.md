@@ -5,12 +5,20 @@
 
 A free, personal, all-in-one community website inspired by modern engagement suites (like Arena.im) — built from original code for personal use.
 
-**Live features:** Home dashboard • Group Chat (4 rooms, demo replies, reactions) • Discussions & Comments • Polls • Live Blog • Q&A board • Events + RSVP • Resources/Bookmarks • Private Notes • Rewards, Points, Levels, Badges & Leaderboard • Global Search • Notifications • Dark/Light mode • Profile • Export/Import backup
+**Design:** Premium dark arena — glassmorphism, neon gradients, animated background, sidebar + right rail, stories row, rich photo post cards (light mode included).
+
+**Features:** Home feed • Group Chat (4 rooms, demo replies) • Discussions & Comments with photo uploads • Polls • Live Blog • Q&A • Events + RSVP • Resources • Private Notes • Rewards/Leaderboard • Search • Notifications • Profile • Export/Import
+
+**🌐 Social Hub (all platforms, no API keys):**
+- *Connect:* save handles for Instagram, TikTok, X, Telegram, YouTube, Facebook, WhatsApp, LinkedIn, Reddit, Pinterest
+- *Post OUT (Social Studio):* compose once, attach a photo, then 1-tap open each platform's official composer/share/upload with caption ready (X, Facebook, Telegram, WhatsApp, LinkedIn, Reddit, Pinterest). Instagram & TikTok legally block direct posting by ANY outside app — caption auto-copies + their upload screen opens, photo downloads in 1 tap.
+- *Pull IN:* paste a public post link → YouTube/TikTok/Instagram embed & play in-feed, X/Telegram via official embeds; plus free RSS auto-import. Posting queue with due reminders.
+- *Real direct posting* (optional later) needs each platform's developer app + OAuth approval (Telegram Bot API is free; X API is paid; Meta/TikTok need app review) — then share() can be swapped for API calls.
 
 ## Cost: ₹0 / $0
 - Hosting: Vercel Hobby (free)
 - APIs: None needed
-- Database: None yet — data is saved in each visitor's browser (`localStorage`, key `pca-v1`)
+- Database: None yet — data is saved in each visitor's browser (`localStorage`, key `pca-v3`)
 
 ## Add a shared database later (optional, free tier)
 When you want all visitors to see the same chat in real time:
