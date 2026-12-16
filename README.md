@@ -5,6 +5,10 @@
 
 A free, personal, all-in-one community website inspired by modern engagement suites (like Arena.im) — built from original code for personal use.
 
+**Artwork:** Original AI-generated neon community artwork in `assets/` (hero + banner, also used on post covers & Social Hub).
+
+**Design v5:** Cinematic aurora background, blueprint grid, cursor glow, splash screen, scroll progress, 3D-tilt hero artwork with floating live chips, animated gradient buttons.
+
 **Design v4:** Premium dark arena — Sora/Inter typography, glassmorphism + mouse-spotlight cards, animated gradient orbs, floating live-preview hero, scrolling live ticker, stories row, gradient post covers, ❤️/🔥/👏 reactions, typing indicators, confetti celebrations, 5 switchable accent themes (Violet/Ocean/Sunset/Emerald/Gold), editable arena name, scroll-reveal animations (light mode included).
 
 **Features:** Home feed • Group Chat (4 rooms, demo replies) • Discussions & Comments with photo uploads • Polls • Live Blog • Q&A • Events + RSVP • Resources • Private Notes • Rewards/Leaderboard • Search • Notifications • Profile • Export/Import
